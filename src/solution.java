@@ -10,7 +10,11 @@ public class solution {
 		Scanner scanner = new Scanner(System.in);
 		Random random = new Random();
 
-		int rastgeleSayi = random.nextInt(1, 15); 
+		System.out.println("Sayı Aralığı Kaçta Başlasın ? ");
+		int start = scanner.nextInt();
+		System.out.println("Sayı Aralığı Kaçta Bitsin ? ");
+		int last = scanner.nextInt();
+		int rastgeleSayi = random.nextInt(start, last);
 		System.out.println("Hak sayısını giriniz...");
 		int haksayisi = scanner.nextInt();
 		int syc = 0;
@@ -37,7 +41,7 @@ public class solution {
 			}
 
 			if (haksayisi == 0) {
-				
+
 				System.out.println("Üzgünüm, hakkınız bitti. Doğru sayı: " + rastgeleSayi);
 			} else {
 				System.out.println("Kalan hakkınız: " + haksayisi);
